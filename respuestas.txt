@@ -1,0 +1,26 @@
+=== INTERACCIÓN 1 ===
+
+--- Integrantes que participaron ---
+ALFA: Matheo Romero
+BETA: Fabrizio Zepesky 
+
+--- Respuestas ---
+
+a) ¿ALFA ve los datos que cargaron los demás en su repositorio?
+Sí, cuando beta subio el archivo modificado lo pude visibilizar.
+
+b) ¿Si ALFA agrega un archivo los demás integrantes lo ven?
+Sí, una vez que ALFA hace push, los demás pueden hacer git pull 
+y descargar el archivo nuevo a su repositorio local.
+
+c) ¿Si BETA agrega un archivo los demás integrantes lo ven?
+Sí, de la misma forma. Cuando BETA hace push, cualquier integrante 
+puede hacer git pull y ver el archivo en su repositorio local.
+
+d) ¿De qué forma se comunicaron ustedes?
+[Discord / Commits / Errores]
+
+e) ¿Cuál es la mejor forma de comunicarse entre ustedes dentro de github?
+La mejor forma es usando los comentarios en los commits por el momento 
+dentro del mismo repositorio, ya que queda registrado y organizado 
+junto al código.
